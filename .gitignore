@@ -1,0 +1,12 @@
+.local/
+.gradle/
+build/
+local.properties
+.env
+.env.*
+*.apk
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing-password.txt
